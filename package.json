@@ -1,0 +1,22 @@
+{
+  "name": "my_react",
+  "version": "1.0.0",
+  "description": "React with me",
+  "main": "App.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PS-Prashant/My_React.git"
+  },
+  "keywords": [
+    "react"
+  ],
+  "author": "prashant sharma",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/PS-Prashant/My_React/issues"
+  },
+  "homepage": "https://github.com/PS-Prashant/My_React#readme"
+}
